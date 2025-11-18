@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contáctanos - Cabinas SpeedNet</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="../icono/favicon-16x16.png">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="bg-light d-flex flex-column" style="min-height: 100vh;">
+
+<!-- HEADER -->
+<header class="bg-dark text-white p-3 text-center shadow">
+  <h2 class="fw-bold">UltraNet Gaming</h2>
+  <nav class="mt-2">
+    <a class="text-white mx-3" href="../index.html">Inicio</a>
+    <a class="text-white mx-3" href="nosotros.html">Nosotros</a>
+    <a class="text-white mx-3" href="productos.html">Productos</a>
+    <a class="text-white mx-3" href="Contáctanos.html">Contáctanos</a>
+  </nav>
+</header>
+
+
+<!-- CONTENIDO -->
+<div class="container mt-5 flex-grow-1">
+
+    <h1 class="text-center fw-bold mb-3">Contáctanos</h1>
+    <!-- Textos en blanco -->
+    <p class="text-center text-white mb-3">
+        Envíanos tu consulta y te responderemos lo antes posible.
+    </p>
+    <p class="text-center text-white mb-5">
+        Conectando personas, impulsando gamers y apoyando estudiantes desde 2020.
+    </p>
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <!-- TARJETA DEL FORMULARIO -->
+            <div class="card shadow border-0 p-4 mb-4">
+
+                <h4 class="fw-bold mb-3">
+                    <i class="bi bi-envelope-paper-fill text-primary me-2"></i>Formulario de Contacto
+                </h4>
+
+                <form id="form-contacto">
+
+                    <!-- Nombre -->
+                    <label class="fw-bold">Nombre *</label>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                        <input type="text" class="form-control" required placeholder="Tu nombre completo">
+                    </div>
+
+                    <!-- Teléfono -->
+                    <label class="fw-bold">Número de Teléfono *</label>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="bi bi-telephone-fill"></i></span>
+                        <input type="tel" class="form-control" required placeholder="Ejemplo Perú: 987654321" pattern="^[0-9]{8,12}$" title="Ingresa un número válido (de 8 a 12 dígitos)">
+                    </div>
+
+                    <!-- Correo -->
+                    <label class="fw-bold">Correo Electrónico</label>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                        <input type="email" class="form-control" placeholder="ejemplo@gmail.com">
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="promo">
+                        <label class="form-check-label" for="promo">
+                            Quiero recibir promociones y novedades
+                        </label>
+                    </div>
+
+                    <!-- Mensaje -->
+                    <label class="fw-bold">Mensaje</label>
+                    <textarea class="form-control mb-4" rows="4" style="resize: none;" placeholder="Escribe tu consulta aquí..."></textarea>
+
+                    <!-- Botones -->
+                    <div class="d-flex justify-content-between">
+                        <button class="btn btn-success px-4" type="submit">
+                            <i class="bi bi-send-fill me-1"></i>Enviar
+                        </button>
+                        <button class="btn btn-secondary px-4" type="reset">
+                            <i class="bi bi-x-circle-fill me-1"></i>Cancelar
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- MAPA (Google Maps) -->
+            <div class="card shadow border-0 p-3">
+                <h5 class="fw-bold mb-3"><i class="bi bi-geo-alt-fill me-2 text-danger"></i>Encuéntranos</h5>
+                
+                <div class="ratio ratio-16x9 mb-2" style="border-radius:8px; overflow:hidden;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d314.7554867000588!2d-77.06214458439725!3d-11.985502375745368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105cfe300f3f2a7%3A0xc42fb1f7d7843584!2sC.%20Las%20Tunas%20379%2C%20Lima%2015311!5e1!3m2!1ses-419!2spe!4v1763486590853!5m2!1ses-419!2spe" 
+                        style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <p class="mb-0 text-end">
+                    <a href="https://www.google.com/maps/place/C.+Las+Tunas+379,+Lima+15311" target="_blank" class="text-decoration-none">
+                        Ver mapa en pantalla completa <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  © 2025 Cabinas SpeedNet - Todos los derechos reservados
+</footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS EXTERNO -->
+<script src="../js/contacto.js"></script>
+
+</body>
+</html>
